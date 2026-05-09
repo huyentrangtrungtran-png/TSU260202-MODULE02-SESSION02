@@ -1,0 +1,9 @@
+CREATE DATABASE ss02_tsu;
+USE ss02_tsu;
+
+CREATE TABLE SinhVien(
+MaSinhVien INT PRIMARY KEY AUTO_INCREMENT,
+HoTen VARCHAR(150) NOT NULL,
+NgaySinh DATETIME DEFAULT current_timestamp,
+gender VARCHAR(10)
+);
